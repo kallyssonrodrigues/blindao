@@ -393,7 +393,7 @@ function telaMais() {
   <button class="menu" data-a="exportar">Exportar meus registros (planilha CSV)</button>
   <button class="menu danger" data-a="sair">Sair da conta</button>
   <p class="muted small">Seus registros ficam salvos no celular e sobem para a nuvem quando houver internet. Instale pelo Safari: Compartilhar › Adicionar à Tela de Início.</p>
-  <p class="muted small">Blindão v1.0</p>`;
+  <p class="muted small">Blindão v1.1</p>`;
 }
 
 /* ---------------- ações ---------------- */

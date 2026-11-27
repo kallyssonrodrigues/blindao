@@ -1,5 +1,5 @@
 // Service worker: guarda o app no celular para abrir sem internet.
-const VERSAO = "blindao-v1";
+const VERSAO = "blindao-v2";
 const ARQUIVOS = ["./", "./index.html", "./app.js", "./data.js", "./store-firebase.js", "./manifest.webmanifest",
   "./icons/apple-touch-icon.png", "./icons/icon-192.png", "./icons/icon-512.png"];
 const FB = ["firebase-app.js", "firebase-auth.js", "firebase-firestore.js"]
